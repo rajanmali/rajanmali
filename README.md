@@ -4,7 +4,7 @@
 
 ### Frontend Web Developer · Next.js · React · TypeScript
 
-[![Website](https://img.shields.io/badge/rajanmali.com-6E56CF?style=for-the-badge&logo=safari&logoColor=white)](https://rajanmali.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/rajanmali) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajanm1828@gmail.com)
+[![Website](https://img.shields.io/badge/rajanmali.com-6E56CF?style=for-the-badge&logo=safari&logoColor=white)](https://rajanmali.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rajan-mali-aus/) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajanm1828@gmail.com)
 
 </div>
 
@@ -19,10 +19,14 @@ Currently at **Fuzn Studios** building client marketing websites and a shared Re
 ### [Decant](https://decant.rajanmali.com) · fragrance collection app
 Search 1,479 perfumes, keep lists, log what you wear and see your taste on a scent wheel, with recommendations based on what you own. Tested with pytest, Vitest and Playwright, including axe accessibility checks.
 
+<a href="https://decant.rajanmali.com"><img src="https://github.com/user-attachments/assets/21bb45a1-9ecb-4afc-bd4a-4cdd2682765c" width="480" alt="Decant perfume search with scent family tags"></a>
+
 `Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Docker` `AWS` · [Live demo](https://decant.rajanmali.com/demo) · [Code](https://github.com/rajanmali/decant)
 
 ### [Clatter](https://rajanmali.github.io/clatter/) · a webcam mirror made of wooden tiles
 Thousands of spring-damped tiles tilt towards a movable light to draw your portrait, with synthesised sound. Runs entirely in the browser. Inspired by Daniel Rozin's *Wooden Mirror*.
+
+<a href="https://rajanmali.github.io/clatter/?demo"><img src="https://github.com/user-attachments/assets/be7bbeb6-c778-44c2-acd2-420da3cef3a8" width="480" alt="Clatter drawing a face with tilted wooden tiles"></a>
 
 `JavaScript` `Canvas/Web Audio` · [Try it](https://rajanmali.github.io/clatter/?demo) · [Code](https://github.com/rajanmali/clatter) · [Write-up](https://rajanmali.com/logs/the-maths-of-a-wooden-mirror)
 
