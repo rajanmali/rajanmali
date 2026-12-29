@@ -1,45 +1,63 @@
+<div align="center">
+
 # Hi, I'm Rajan Mali 👋
 
-## Frontend Web Developer — Next.js · React · TypeScript
+### Frontend Web Developer · Next.js · React · TypeScript
+
+[![Website](https://img.shields.io/badge/rajanmali.com-6E56CF?style=for-the-badge&logo=safari&logoColor=white)](https://rajanmali.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/rajanmali) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajanm1828@gmail.com)
+
+</div>
 
 Frontend developer with 4+ years of professional experience shipping production React and TypeScript applications. I specialise in component-driven development, headless CMS architecture (Sanity), and building accessible, performant interfaces from designer specs through to production deployment.
 
-Currently working at **Fuzn Studios** building client marketing websites and a shared React component library. Based in Sydney, NSW — eligible to work in Australia with no restrictions.
-
-📫 **rajanm1828@gmail.com** &nbsp;|&nbsp; 🌐 **[rajanmali.com](https://rajanmali.com)** &nbsp;|&nbsp; 💼 **[linkedin.com/in/rajanmali](https://linkedin.com/in/rajanmali)**
-
----
-
-## 🧰 Tech Stack
-
-| Category | Technologies |
-|---|---|
-| **Core** | ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) |
-| **Styling** | ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![CSS Modules](https://img.shields.io/badge/CSS%20Modules-%23000000.svg?style=for-the-badge&logo=css3&logoColor=white) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) |
-| **CMS & Content** | ![Sanity](https://img.shields.io/badge/Sanity-F03E2F?style=for-the-badge&logo=sanity&logoColor=white) |
-| **State & Data** | ![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) |
-| **Backend & APIs** | ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) |
-| **Tooling** | ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) |
-| **Design** | ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) |
+Currently at **Fuzn Studios** building client marketing websites and a shared React component library. Based in Sydney, NSW, with no restrictions on working in Australia.
 
 ---
 
 ## 🚀 Key Projects
 
-**[rajanmali.com](https://rajanmali.com) — Personal Portfolio** &mdash; `Next.js 15` `Sanity CMS` `TypeScript` `Tailwind CSS` `Vercel`
+### [Decant](https://decant.rajanmali.com) · fragrance collection app
+Search 1,479 perfumes, keep lists, log what you wear and see your taste on a scent wheel, with recommendations based on what you own. Tested with pytest, Vitest and Playwright, including axe accessibility checks.
 
-Built a fully custom personal site using Next.js 15 App Router with Sanity as the headless CMS. Designed Sanity schemas for content types, wrote GROQ queries, and wired the Studio to the front-end component layer. ISR for content-heavy pages; deployed on Vercel with preview environments on every PR. Scored 95+ across all Google Lighthouse categories with WCAG AA accessibility throughout.
+`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Docker` `AWS` · [Live demo](https://decant.rajanmali.com/demo) · [Code](https://github.com/rajanmali/decant)
 
-**[UI Forge](https://rajanmali.github.io/UI-Forge) — React Component Library** &mdash; `React` `TypeScript` `Redux Toolkit` `RTK Query` `Storybook` `GitHub Actions`
+### [Clatter](https://rajanmali.github.io/clatter/) · a webcam mirror made of wooden tiles
+Thousands of spring-damped tiles tilt towards a movable light to draw your portrait, with synthesised sound. Runs entirely in the browser. Inspired by Daniel Rozin's *Wooden Mirror*.
 
-Designed and published a 21-component React library with 5 themes, dark mode, and full Storybook documentation. CI/CD via GitHub Actions with automated Vitest testing on every push.
+`JavaScript` `Canvas/Web Audio` · [Try it](https://rajanmali.github.io/clatter/?demo) · [Code](https://github.com/rajanmali/clatter) · [Write-up](https://rajanmali.com/logs/the-maths-of-a-wooden-mirror)
 
-**[DCJ CMS Prototype](https://github.com/rajanmali/dcj-cms-prototype) — Government CMS** &mdash; `React` `TypeScript` `Vitest` `GitHub Actions`
+### [Sydney Time Warp](https://rajanmali.github.io/sydney-time-warp/) · a map where distance is drive time
+Sydney, Melbourne and Brisbane stretch and shrink through a day of modelled traffic, using OpenStreetMap roads, shortest-path routing and GPU animation.
 
-AEM-inspired content management prototype with a 3-stage publishing workflow and multifield card editing. Wrote Vitest unit tests and configured GitHub Actions for automated test runs on every commit.
+<a href="https://rajanmali.github.io/sydney-time-warp/"><img src="https://raw.githubusercontent.com/rajanmali/sydney-time-warp/HEAD/assets/am-peak.png" width="480" alt="Sydney road network warped by morning peak drive times"></a>
+
+`Three.js` `OpenStreetMap` · [Live](https://rajanmali.github.io/sydney-time-warp/) · [Code](https://github.com/rajanmali/sydney-time-warp)
+
+### [UI Forge](https://rajanmali.github.io/UI-Forge/) · React component library
+25 accessible components with 5 themes, dark mode, Storybook docs, 154 unit tests and 23 end-to-end tests, released through CI.
+
+`React` `TypeScript` `Redux Toolkit` `RTK Query` `Storybook` · [Demo](https://rajanmali.github.io/UI-Forge/) · [Storybook](https://rajanmali.github.io/UI-Forge/storybook/) · [Code](https://github.com/rajanmali/UI-Forge)
+
+### [DCJ CMS Prototype](https://rajanmali.github.io/dcj-cms-prototype/) · government CMS authoring UI
+AEM-inspired prototype with a 3-stage publishing workflow and in-place component editing, built to WCAG AA patterns.
+
+`React` `TypeScript` `Redux Toolkit` `Express` · [Demo](https://rajanmali.github.io/dcj-cms-prototype/) (first load can take up to a minute) · [Code](https://github.com/rajanmali/dcj-cms-prototype)
 
 ---
 
-## 🌐 Socials
+## 🧰 Tech Stack
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/rajanmali_/)  [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@rajanmali)
+| | |
+|---|---|
+| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white) |
+| **Styling** | ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white) ![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white) ![CSS Modules](https://img.shields.io/badge/CSS%20Modules-000000?style=flat-square&logo=css&logoColor=white) ![Styled Components](https://img.shields.io/badge/Styled%20Components-DB7093?style=flat-square&logo=styled-components&logoColor=white) |
+| **State &amp; content** | ![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-593D88?style=flat-square&logo=redux&logoColor=white) ![React Query](https://img.shields.io/badge/React%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white) ![Sanity](https://img.shields.io/badge/Sanity-F03E2F?style=flat-square&logo=sanity&logoColor=white) |
+| **Backend &amp; data** | ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) |
+| **Tooling** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2671E5?style=flat-square&logo=githubactions&logoColor=white) ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-252529?style=flat-square&logo=vitest&logoColor=FCC72B) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) |
+| **Design** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white) |
+
+---
+
+## 🌐 Elsewhere
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/rajanmali_/) [![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@rajanmali)
